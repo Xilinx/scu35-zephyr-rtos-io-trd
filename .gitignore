@@ -1,0 +1,7 @@
+hw/build/
+hw/vivado*
+hw/.Xil/
+hw/vivado*
+sw/build/
+sw/.Xil/
+docs/
