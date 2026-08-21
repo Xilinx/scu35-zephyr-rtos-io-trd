@@ -1,0 +1,105 @@
+# Copyright (C) 2025, Advanced Micro Devices, Inc. All rights reserved.
+# SPDX-License-Identifier: MIT
+
+set_property PACKAGE_PIN K6       [get_ports "ACL_SCU35_INT1"] ;# Bank  66 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L19P_AD11P_66
+set_property IOSTANDARD  LVCMOS33 [get_ports "ACL_SCU35_INT1"] ;# Bank  66 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L19P_AD11P_66
+set_property PACKAGE_PIN J6       [get_ports "ACL_SCU35_INT2"] ;# Bank  66 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L19N_AD11N_66
+set_property IOSTANDARD  LVCMOS33 [get_ports "ACL_SCU35_INT2"] ;# Bank  66 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L19N_AD11N_66
+
+set_property PACKAGE_PIN R4       [get_ports "PMOD0_P1"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L33P_FCS1_B_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD0_P1"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L33P_FCS1_B_65
+set_property PACKAGE_PIN R3       [get_ports "PMOD0_P2"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L35P_PERSTN0_B_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD0_P2"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L35P_PERSTN0_B_65
+set_property PACKAGE_PIN W3       [get_ports "PMOD0_P3"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L36N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD0_P3"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L36N_65
+set_property PACKAGE_PIN V3       [get_ports "PMOD0_P4"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L36P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD0_P4"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L36P_65
+set_property PACKAGE_PIN U3       [get_ports "PMOD0_P5"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L37N_D09_OSPID05_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD0_P5"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L37N_D09_OSPID05_65
+set_property PACKAGE_PIN U4       [get_ports "PMOD0_P6"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L37P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD0_P6"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L37P_65
+set_property PACKAGE_PIN T6       [get_ports "PMOD0_P7"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L38N_D06_OSPID02_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD0_P7"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L38N_D06_OSPID02_65
+set_property PACKAGE_PIN R6       [get_ports "PMOD0_P8"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L38P_OSPI_DS_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD0_P8"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L38P_OSPI_DS_65
+
+set_property PACKAGE_PIN U1       [get_ports "PMOD1_P1"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L39N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD1_P1"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L39N_65
+set_property PACKAGE_PIN T1       [get_ports "PMOD1_P2"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L39P_D04_OSPID00_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD1_P2"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L39P_D04_OSPID00_65
+set_property PACKAGE_PIN P4       [get_ports "PMOD1_P3"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L40N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD1_P3"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L40N_65
+set_property PACKAGE_PIN P5       [get_ports "PMOD1_P4"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L40P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD1_P4"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L40P_65
+set_property PACKAGE_PIN P2       [get_ports "PMOD1_P5"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L41N_OSPI_ECC_FAIL_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD1_P5"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L41N_OSPI_ECC_FAIL_65
+set_property PACKAGE_PIN P3       [get_ports "PMOD1_P6"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L41P_OSPI_RST_B_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD1_P6"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L41P_OSPI_RST_B_65
+set_property PACKAGE_PIN R1       [get_ports "PMOD1_P7"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L42N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD1_P7"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L42N_65
+set_property PACKAGE_PIN P1       [get_ports "PMOD1_P8"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L42P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD1_P8"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L42P_65
+
+set_property PACKAGE_PIN AA3      [get_ports "PMOD2_P1"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L25P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD2_P1"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L25P_65
+set_property PACKAGE_PIN V2       [get_ports "PMOD2_P2"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L26N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD2_P2"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L26N_65
+set_property PACKAGE_PIN U2       [get_ports "PMOD2_P3"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L26P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD2_P3"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L26P_65
+set_property PACKAGE_PIN AA1      [get_ports "PMOD2_P4"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L27N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD2_P4"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L27N_65
+set_property PACKAGE_PIN Y1       [get_ports "PMOD2_P5"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L27P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD2_P5"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L27P_65
+set_property PACKAGE_PIN P6       [get_ports "PMOD2_P6"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L28N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD2_P6"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L28N_65
+set_property PACKAGE_PIN N6       [get_ports "PMOD2_P7"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L28P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD2_P7"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L28P_65
+set_property PACKAGE_PIN V5       [get_ports "PMOD2_P8"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L29N_D11_OSPID07_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD2_P8"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L29N_D11_OSPID07_65
+
+set_property PACKAGE_PIN V6       [get_ports "PMOD3_P1"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L29P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD3_P1"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L29P_65
+set_property PACKAGE_PIN AD1      [get_ports "PMOD3_P2"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L30N_D08_OSPID04_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD3_P2"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L30N_D08_OSPID04_65
+set_property PACKAGE_PIN AC1      [get_ports "PMOD3_P3"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L30P_D10_OSPID06_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD3_P3"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L30P_D10_OSPID06_65
+set_property PACKAGE_PIN AA2      [get_ports "PMOD3_P4"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L31N_D05_OSPID01_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD3_P4"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L31N_D05_OSPID01_65
+set_property PACKAGE_PIN Y3       [get_ports "PMOD3_P5"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L31P_D07_OSPID03_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD3_P5"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L31P_D07_OSPID03_65
+set_property PACKAGE_PIN AB1      [get_ports "PMOD3_P6"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L32N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD3_P6"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L32N_65
+set_property PACKAGE_PIN AB2      [get_ports "PMOD3_P7"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L32P_BUSY_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD3_P7"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L32P_BUSY_65
+set_property PACKAGE_PIN T4       [get_ports "PMOD3_P8"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L33N_CSI_B_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "PMOD3_P8"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L33N_CSI_B_65
+
+set_property PACKAGE_PIN AE3      [get_ports "CLICK1_RST"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L14N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "CLICK1_RST"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L14N_65
+set_property PACKAGE_PIN AA7      [get_ports "CLICK1_INT"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L17N_D23_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "CLICK1_INT"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L17N_D23_65
+set_property PACKAGE_PIN V8       [get_ports "click1_spi_sck_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L15N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "click1_spi_sck_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L15N_65
+set_property PACKAGE_PIN AE4      [get_ports "click1_spi_ss_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L14P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "click1_spi_ss_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L14P_65
+set_property PACKAGE_PIN AB8      [get_ports "click1_spi_io0_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L16N_D27_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "click1_spi_io0_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L16N_D27_65
+set_property PACKAGE_PIN V9       [get_ports "click1_spi_io1_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L15P_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "click1_spi_io1_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L15P_65
+set_property PACKAGE_PIN F1       [get_ports "MCLICK1_3V3_ON"] ;# Bank  66 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L10N_AD12N_66
+set_property IOSTANDARD  LVCMOS33 [get_ports "MCLICK1_3V3_ON"] ;# Bank  66 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L10N_AD12N_66
+
+set_property PACKAGE_PIN V7       [get_ports "CLICK2_RST"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L19P_D19_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "CLICK2_RST"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L19P_D19_65
+set_property PACKAGE_PIN AD3      [get_ports "CLICK2_INT"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L23N_HDGC_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "CLICK2_INT"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L23N_HDGC_65
+set_property PACKAGE_PIN AA4      [get_ports "click2_spi_ss_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L20N_D13_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "click2_spi_ss_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L20N_D13_65
+set_property PACKAGE_PIN Y4       [get_ports "click2_spi_sck_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L20P_D15_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "click2_spi_sck_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L20P_D15_65
+set_property PACKAGE_PIN V4       [get_ports "click2_spi_io0_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L21P_D12_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "click2_spi_io0_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L21P_D12_65
+set_property PACKAGE_PIN W4       [get_ports "click2_spi_io1_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L21N_65
+set_property IOSTANDARD  LVCMOS33 [get_ports "click2_spi_io1_io"] ;# Bank  65 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L21N_65
+set_property PACKAGE_PIN N5       [get_ports "MCLICK2_3V3_ON"] ;# Bank  66 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L9P_AD13P_66
+set_property IOSTANDARD  LVCMOS33 [get_ports "MCLICK2_3V3_ON"] ;# Bank  66 VCCO - VR_VCCO_65_66_67_68_3V3 - IO_L9P_AD13P_66

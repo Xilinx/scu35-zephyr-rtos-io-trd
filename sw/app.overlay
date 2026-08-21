@@ -1,0 +1,171 @@
+// # Copyright (C) 2025, Advanced Micro Devices, Inc. All rights reserved.
+// # SPDX-License-Identifier: MIT
+
+#include <zephyr/dt-bindings/gpio/gpio.h>
+
+
+/ {
+    chosen {
+	zephyr,sram="/memory@20000";
+	zephyr,flash = "/memory@0";
+        stdout-path = "serial1:115200n8";
+        zephyr,console = "serial1";
+
+    };
+    gpio_keys {
+	compatible = "gpio-keys";
+	led0_red: led0_red {
+	    gpios = <&axi_gpio_4 0 GPIO_ACTIVE_HIGH>;
+	};
+	led0_green: led0_green {
+	    gpios = <&axi_gpio_4 1 GPIO_ACTIVE_HIGH>;
+	};
+	led0_blue: led0_blue {
+	    gpios = <&axi_gpio_4 2 GPIO_ACTIVE_HIGH>;
+	};
+	led1_red: led1_red {
+	    gpios = <&axi_gpio_4_1 0 GPIO_ACTIVE_HIGH>;
+	};
+	led1_green: led1_green {
+	    gpios = <&axi_gpio_4_1 1 GPIO_ACTIVE_HIGH>;
+	};
+	led1_blue: led1_blue {
+	    gpios = <&axi_gpio_4_1 2 GPIO_ACTIVE_HIGH>;
+	};
+	led2_red: led2_red {
+	    gpios = <&axi_gpio_5 0 GPIO_ACTIVE_HIGH>;
+	};
+	led2_green: led2_green {
+	    gpios = <&axi_gpio_5 1 GPIO_ACTIVE_HIGH>;
+	};
+	led2_blue: led2_blue {
+	    gpios = <&axi_gpio_5 2 GPIO_ACTIVE_HIGH>;
+	};
+	led3_red: led3_red {
+	    gpios = <&axi_gpio_5_1 0 GPIO_ACTIVE_HIGH>;
+	};
+	led3_green: led3_green {
+	    gpios = <&axi_gpio_5_1 1 GPIO_ACTIVE_HIGH>;
+	};
+	led3_blue: led3_blue {
+	    gpios = <&axi_gpio_5_1 2 GPIO_ACTIVE_HIGH>;
+	};
+	led4_red: led4_red {
+	    gpios = <&axi_gpio_6 0 GPIO_ACTIVE_HIGH>;
+	};
+	led4_green: led4_green {
+	    gpios = <&axi_gpio_6 1 GPIO_ACTIVE_HIGH>;
+	};
+	led4_blue: led4_blue {
+	    gpios = <&axi_gpio_6 2 GPIO_ACTIVE_HIGH>;
+	};
+        button_c: button_c {
+            gpios = <&axi_gpio_6_1 0 GPIO_ACTIVE_LOW>;
+        };
+        button_s: button_s {
+            gpios = <&axi_gpio_6_1 1 GPIO_ACTIVE_LOW>;
+        };
+        button_n: button_n {
+            gpios = <&axi_gpio_6_1 2 GPIO_ACTIVE_LOW>;
+        };
+        button_e: button_e {
+            gpios = <&axi_gpio_6_1 3 GPIO_ACTIVE_LOW>;
+        };
+        button_w: button_w {
+            gpios = <&axi_gpio_6_1 4 GPIO_ACTIVE_LOW>;
+        };
+    };
+};
+   
+
+&axi_iic_0 {
+	lis2de12: lis2de12@18 {
+		status = "okay";
+		compatible = "st,lis2de12";
+		reg = <0x18>;
+		interrupts = <0xc 2>;
+		friendly-name = "SCU35 U18 Accelerometer";
+	};
+};
+
+&axi_iic_1 {
+	eeprom0: eeprom@50 {
+		reg = <0x50>;
+		size = <8192>;
+		pagesize = <32>;
+		address-width = <16>;
+		timeout = <5>;
+                compatible = "atmel,at24";
+		status = "okay";
+	};
+};
+
+&axi_gpio_0 {
+	gpio-line-names = "PMOD0_P1", "PMOD0_P2", "PMOD0_P3", "PMOD0_P4", "PMOD0_P5", "PMOD0_P6", "PMOD0_P7", "PMOD0_P8";
+	label = "PMOD0";
+};
+&axi_gpio_1 {
+	gpio-line-names = "PMOD1_P1", "PMOD1_P2", "PMOD1_P3", "PMOD1_P4", "PMOD1_P5", "PMOD1_P6", "PMOD1_P7", "PMOD1_P8";
+	label = "PMOD1";
+};
+&axi_gpio_2 {
+	gpio-line-names = "PMOD2_P1", "PMOD2_P2", "PMOD2_P3", "PMOD2_P4", "PMOD2_P5", "PMOD2_P6", "PMOD2_P7", "PMOD2_P8";
+	label = "PMOD2";
+};
+&axi_gpio_3 {
+	gpio-line-names = "PMOD3_P1", "PMOD3_P2", "PMOD3_P3", "PMOD3_P4", "PMOD3_P5", "PMOD3_P6", "PMOD3_P7", "PMOD3_P8";
+	label = "PMOD3";
+};
+&axi_gpio_4 {
+	gpio-line-names = "LED0_RED", "LED0_GREEN", "LED0_BLUE";
+	label = "LED0";
+};
+&axi_gpio_4_1 {
+	gpio-line-names = "LED1_RED", "LED1_GREEN", "LED1_BLUE";
+	label = "LED1";
+};
+&axi_gpio_5 {
+	gpio-line-names = "LED2_RED", "LED2_GREEN", "LED2_BLUE";
+	label = "LED2";
+};
+&axi_gpio_5_1 {
+	gpio-line-names = "LED3_RED", "LED3_GREEN", "LED3_BLUE";
+	label = "LED3";
+};
+&axi_gpio_6 {
+	gpio-line-names = "LED4_RED", "LED4_GREEN", "LED4_BLUE";
+	label = "LED4";
+};
+&axi_gpio_6_1 {
+	gpio-line-names = "BUTTON_C", "BUTTON_S", "BUTTON_N", "BUTTON_E", "BUTTON_W";
+	label = "BUTTONS";
+};
+
+&axi_quad_spi_1 {
+        click_can_1: can@0 {
+                compatible = "microchip,mcp2515";
+                spi-max-frequency = <1000000>;
+                status = "okay";
+                reg = <0x0>;
+                osc-freq = <10000000>;
+                int-gpios = <&axi_gpio_7 0 GPIO_ACTIVE_LOW>;
+                can-transceiver {
+                        max-bitrate = <1000000>;
+                };
+        };
+};
+
+&axi_quad_spi_2 {
+        click_can_2: can@1 {
+                compatible = "microchip,mcp2515";
+                spi-max-frequency = <1000000>;
+                status = "okay";
+                reg = <0x0>;
+                osc-freq = <10000000>;
+                int-gpios = <&axi_gpio_7 1 GPIO_ACTIVE_LOW>;
+                can-transceiver {
+                        max-bitrate = <1000000>;
+                };
+        };
+};
+
